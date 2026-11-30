@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#F8F8F4" stroke="#E7E9E4" stroke-width="2" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="24"
+    font-weight="700"
+    letter-spacing="1"
+    fill="#242824"
+  >
+    MJ
+  </text>
+  <circle cx="50" cy="14" r="4" fill="#849C87" />
+</svg>
